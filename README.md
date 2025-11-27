@@ -1,16 +1,30 @@
-# jolly_podcast_app
 
-A new Flutter project.
+# jolly_podcast
+A Podcast Player app
+## How to Run
+1. flutter pub get
+2. flutter run
 
-## Getting Started
+## State Management
+- Riverpod (ProviderScope + FutureProvider + StateNotifier)
 
-This project is a starting point for a Flutter application.
+## Networking
+- Dio with interceptor for token injection
+- Secure token storage using flutter_secure_storage
 
-A few resources to get you started if this is your first Flutter project:
+## Features Implemented
+- Login screen with API integration
+- Token saved and reused
+- Podcast list fetched from API
+- Podcast player with just_audio
+- Clean architecture with separation of concerns
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Assumptions
+- API response format matches Swagger
+- User always logs in before accessing podcasts
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## If I Had More Time
+- Implement better UI matching Figma
+- Stylish Response toast
+- Perfect the play controls
+
